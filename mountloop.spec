@@ -1,8 +1,8 @@
 Summary: Allow users to mount files via loopback
 Name: mountloop
 Version: 0.15.4
-Release: 9
-URL: https://www.mandriva.com/
+Release: 10
+URL: https://mandriva.com/
 Source0: %{name}-%{version}.tar.bz2
 License: GPL
 Group: System/Base
